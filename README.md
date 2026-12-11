@@ -95,17 +95,17 @@
 
 | # | Task | ✅ Done | ⏳ Pending | ⏭️ Skip |
 |:-:|------|:------:|:---------:|:------:|
-| 23.1 | Log in to AWS console, keep region as `us-east-1` | ⬜ | ☑️ | ⬜ |
-| 23.2 | IAM → Create new user (name: `firstproj`) | ⬜ | ☑️ | ⬜ |
-| 23.3 | Attach policy → `AdministratorAccess` → next → create user | ⬜ | ☑️ | ⬜ |
-| 23.4 | User → Security Credentials → Access Keys → Create access key → select **CLI** → agree → next → create → download CSV | ⬜ | ☑️ | ⬜ |
-| 23.5 | Set AWS env variables from the CSV values<br>**Bash:** `export AWS_ACCESS_KEY_ID="..."` and `export AWS_SECRET_ACCESS_KEY="..."` → check with `echo $AWS_ACCESS_KEY_ID`<br>**PowerShell:** `$env:AWS_ACCESS_KEY_ID="..."` and `$env:AWS_SECRET_ACCESS_KEY="..."` → check with `echo $env:AWS_ACCESS_KEY_ID` | ⬜ | ☑️ | ⬜ |
-| 23.6 | Add access key, secret key and region name to `constants/__init__.py` | ⬜ | ☑️ | ⬜ |
-| 23.7 | Add code to `src/configuration/aws_connection.py` (to work with S3) | ⬜ | ☑️ | ⬜ |
-| 23.8 | Ensure these are in `constants/__init__.py`:<br>↳ `MODEL_EVALUATION_CHANGED_THRESHOLD_SCORE: float = 0.02`<br>↳ `MODEL_BUCKET_NAME = "my-model-mlopsproj"`<br>↳ `MODEL_PUSHER_S3_KEY = "model-registry"` | ⬜ | ☑️ | ⬜ |
-| 23.9 | S3 → Create bucket → Region: `us-east-1` → General purpose → Name: `my-model-mlopsproj` → uncheck "Block all public access" and acknowledge → Create bucket | ⬜ | ☑️ | ⬜ |
-| 23.10 | In `src/aws_storage`, add code for configs to pull/push model from the S3 bucket | ⬜ | ☑️ | ⬜ |
-| 23.11 | In `entity` dir, add `s3_estimator.py` with functions to pull/push data from S3 | ⬜ | ☑️ | ⬜ |
+| 23.1 | Log in to AWS console, keep region as `us-east-1` | ☑️ | ⬜ | ⬜ |
+| 23.2 | IAM → Create new user (name: `firstproj`) | ☑️ | ⬜ | ⬜ |
+| 23.3 | Attach policy → `AdministratorAccess` → next → create user | ☑️ | ⬜ | ⬜ |
+| 23.4 | User → Security Credentials → Access Keys → Create access key → select **CLI** → agree → next → create → download CSV | ☑️ | ⬜| ⬜ |
+| 23.5 | Set AWS env variables from the CSV values<br>**Bash:** `export AWS_ACCESS_KEY_ID="..."` and `export AWS_SECRET_ACCESS_KEY="..."` → check with `echo $AWS_ACCESS_KEY_ID`<br>**PowerShell:** `$env:AWS_ACCESS_KEY_ID="..."` and `$env:AWS_SECRET_ACCESS_KEY="..."` → check with `echo $env:AWS_ACCESS_KEY_ID` | ☑️ | ⬜ | ⬜ |
+| 23.6 | Add access key, secret key and region name to `constants/__init__.py` | ☑️ | ⬜ | ⬜ |
+| 23.7 | Add code to `src/configuration/aws_connection.py` (to work with S3) | ☑️ | ⬜ | ⬜ |
+| 23.8 | Ensure these are in `constants/__init__.py`:<br>↳ `MODEL_EVALUATION_CHANGED_THRESHOLD_SCORE: float = 0.02`<br>↳ `MODEL_BUCKET_NAME = "my-model-mlopsproj"`<br>↳ `MODEL_PUSHER_S3_KEY = "model-registry"` | ☑️ | ⬜ | ⬜ |
+| 23.9 | S3 → Create bucket → Region: `us-east-1` → General purpose → Name: `my-model-mlopsproj` → uncheck "Block all public access" and acknowledge → Create bucket | ☑️ | ⬜ | ⬜ |
+| 23.10 | In `src/aws_storage`, add code for configs to pull/push model from the S3 bucket | ☑️ | ⬜ | ⬜ |
+| 23.11 | In `entity` dir, add `s3_estimator.py` with functions to pull/push data from S3 | ☑️ | ⬜ | ⬜ |
 
 ---
 
@@ -113,7 +113,7 @@
 
 | # | Task | ✅ Done | ⏳ Pending | ⏭️ Skip |
 |:-:|------|:------:|:---------:|:------:|
-| 24 | Work on **Model Evaluation** and **Model Pusher** components | ⬜ | ☑️ | ⬜ |
+| 24 | Work on **Model Evaluation** and **Model Pusher** components | ☑️ | ⬜ | ⬜ |
 | 25 | Create the code structure of **Prediction Pipeline** and set up `app.py` | ⬜ | ☑️ | ⬜ |
 | 26 | Add `static` and `template` dirs to the project | ⬜ | ☑️ | ⬜ |
 
