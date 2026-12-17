@@ -114,8 +114,8 @@
 | # | Task | ✅ Done | ⏳ Pending | ⏭️ Skip |
 |:-:|------|:------:|:---------:|:------:|
 | 24 | Work on **Model Evaluation** and **Model Pusher** components | ☑️ | ⬜ | ⬜ |
-| 25 | Create the code structure of **Prediction Pipeline** and set up `app.py` | ⬜ | ☑️ | ⬜ |
-| 26 | Add `static` and `template` dirs to the project | ⬜ | ☑️ | ⬜ |
+| 25 | Create the code structure of **Prediction Pipeline** and set up `app.py` | ☑️ | ⬜ | ⬜ |
+| 26 | Add `static` and `template` dirs to the project | ☑️ | ⬜ | ⬜ |
 
 ---
 
